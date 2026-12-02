@@ -26,5 +26,5 @@ final class TemplateInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'November 30 2026 21:23:35 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'December 2 2026 05:11:56 MST';
 }
